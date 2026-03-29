@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins', sans-serif;
+    color:white;
+}
+
+/* NAV */
+nav{
+    position:absolute;
+    width:100%;
+    padding:20px;
+    text-align:center;
+    z-index:10;
+}
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),
+    url('assets/pasarmalam.jpg') center/cover;
+}
+
+/* BOX */
+.container{
+    text-align:center;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:25px;
+    width:350px;
+}
+
+/* TITLE */
+h1{
+    font-family:'Playfair Display', serif;
+    margin-bottom:20px;
+}
+
+/* BUTTON */
+.kontak a{
+    display:block;
+    margin:12px 0;
+    padding:12px;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:600;
+    background:linear-gradient(45deg,#f7971e,#ffd200);
+    color:black;
+    transition:0.3s;
+}
+
+.kontak a:hover{
+    transform:scale(1.07);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="home.html">🏠 Home</a>
+<a href="tentang.html">📖 Tentang</a>
+<a href="kegiatan.html">🎡 Kegiatan</a>
+<a href="kontak.html">📞 Kontak</a>
+</nav>
+
+<div class="hero">
+
+<div class="container">
+
+<h1>📞 Hubungi Saya</h1>
+
+<div class="kontak">
+<a href="https://wa.me/6285364321077">📱 WhatsApp</a>
+<a href="https://instagram.com/nrsymnl-">📸 Instagram</a>
+<a href="https://facebook.com/nrsymnl-">👍 Facebook</a>
+<a href="https://t.me/">✈️ Telegram</a>
+</div>
+
+<p style="margin-top:15px; font-size:14px;">
+Silakan hubungi saya melalui platform di atas.
+Saya akan dengan senang hati merespon 😊
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>

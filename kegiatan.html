@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kegiatan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:linear-gradient(135deg,#1d976c,#093028);
+    color:white;
+}
+
+/* NAV */
+nav{
+    text-align:center;
+    padding:20px;
+}
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:500;
+}
+
+/* JUDUL */
+h1{
+    text-align:center;
+    margin-top:10px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px) scale(1.02);
+}
+
+/* IMAGE */
+.card img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+}
+
+/* VIDEO */
+.card video{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+}
+
+/* CONTENT */
+.content{
+    padding:15px;
+}
+
+.content h3{
+    margin-bottom:8px;
+}
+
+.content p{
+    font-size:13px;
+    line-height:1.5;
+    opacity:0.9;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<a href="home.html">🏠 Home</a>
+<a href="tentang.html">📖 Tentang</a>
+<a href="kegiatan.html">🎡 Kegiatan</a>
+<a href="kontak.html">📞 Kontak</a>
+</nav>
+
+<h1>🎡 Kegiatan Liburan</h1>
+
+<!-- GRID -->
+<div class="grid">
+
+    <!-- 1 -->
+    <div class="card">
+        <img src="assets/pelabuhan.jpg">
+        <div class="content">
+            <h3>🚢 Pelabuhan</h3>
+            <p>
+            Saya melihat aktivitas nelayan yang memancing dan kapal yang berlayar.
+            Suasana di sini sangat tenang dan menyenangkan.
+            </p>
+        </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="card">
+        <img src="assets/pantai.jpg">
+        <div class="content">
+            <h3>🏖️ Pantai</h3>
+            <p>
+            Pergi ke pantai bersama adik menjadi momen yang menyenangkan
+            dengan pemandangan laut yang indah.
+            </p>
+        </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="card">
+        <img src="assets/pasarmalam.jpg">
+        <div class="content">
+            <h3>🎟️ Pasar Malam</h3>
+            <p>
+            Saya membeli tiket dan mencoba berbagai permainan seru
+            di pasar malam yang ramai.
+            </p>
+        </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="card">
+        <video controls>
+            <source src="assets/kora.mp4">
+        </video>
+        <div class="content">
+            <h3>🎢 Kora-Kora</h3>
+            <p>
+            Wahana paling seru dan menegangkan selama liburan!
+            </p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

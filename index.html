@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home - Nur Syariah</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins', sans-serif;
+    color:white;
+    background:#0d3b66;
+}
+
+/* NAVBAR */
+nav{
+    position:absolute;
+    width:100%;
+    padding:20px;
+    text-align:center;
+    z-index:10;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+nav a:hover{
+    color:#ffd200;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:
+    linear-gradient(rgba(13,59,102,0.7),rgba(0,0,0,0.7)),
+    url('assets/pelabuhan.jpg') center/cover;
+}
+
+/* CONTAINER */
+.container{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:25px;
+    max-width:900px;
+    animation:fadeUp 1s ease;
+}
+
+/* FOTO */
+.foto img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:20px;
+    border:5px solid white;
+    transition:0.4s;
+}
+
+.foto img:hover{
+    transform:scale(1.05) rotate(1deg);
+}
+
+/* TEXT */
+.text{
+    text-align:left;
+}
+
+.text h1{
+    font-family:'Playfair Display', serif;
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.text .subtitle{
+    font-size:18px;
+    margin-bottom:20px;
+    opacity:0.9;
+}
+
+/* PARAGRAF */
+.text p{
+    line-height:1.8;
+    margin-bottom:15px;
+    font-size:15px;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:12px 25px;
+    background:linear-gradient(45deg,#f7971e,#ffd200);
+    color:black;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.07);
+}
+
+/* ANIMASI */
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .text{
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<a href="home.html">🏠 Home</a>
+<a href="tentang.html">📖 Tentang</a>
+<a href="kegiatan.html">🎡 Kegiatan</a>
+<a href="kontak.html">📞 Kontak</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    
+    <div class="container">
+
+        <!-- FOTO -->
+        <div class="foto">
+            <img src="assets/profil.jpg">
+        </div>
+
+        <!-- TEXT -->
+        <div class="text">
+
+            <h1> Nur Syariah Manalu</h1>
+
+            <div class="subtitle">
+                Cerita Liburan Lebaran & Momen Bahagia ✨
+            </div>
+
+            <p>
+                Website ini saya buat sebagai ruang untuk berbagi cerita selama liburan Lebaran yang penuh dengan kebahagiaan.
+                Setiap momen yang saya lalui memberikan pengalaman yang berharga dan tak terlupakan.
+            </p>
+
+            <p>
+                Mulai dari suasana pelabuhan yang tenang, perjalanan ke pantai bersama adik,
+                hingga keseruan bermain di pasar malam dan wahana kora-kora,
+                semuanya menjadi bagian dari cerita indah yang ingin saya abadikan.
+            </p>
+
+            <a href="kegiatan.html" class="btn">Lihat Kegiatan 🎡</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
